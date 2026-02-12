@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turnament Antar Kelas 10</title>
+
+<style>
+body{margin:0;font-family:Segoe UI;color:white;overflow-x:hidden}
+
+/* VIDEO BG */
+video{
+position:fixed;
+right:0;bottom:0;
+min-width:100%;min-height:100%;
+z-index:-1;
+}
+
+/* NAV */
+nav{
+background:rgba(0,0,0,0.8);
+padding:15px;text-align:center;
+}
+nav a{color:white;margin:20px;text-decoration:none;font-weight:bold}
+
+.hero{
+height:90vh;
+display:flex;flex-direction:column;
+justify-content:center;align-items:center;
+text-align:center;
+}
+
+h1{
+font-size:50px;
+text-shadow:0 0 25px orange;
+}
+
+.btn{
+padding:15px 30px;
+background:linear-gradient(90deg,#ff6a00,#ff0000);
+border:none;color:white;font-weight:bold;
+cursor:pointer;border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<video autoplay muted loop>
+<source src="https://cdn.coverr.co/videos/coverr-gaming-lights-1567/1080p.mp4">
+</video>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="bracket.html">Bracket</a>
+<a href="admin.html">Admin</a>
+</nav>
+
+<div class="hero">
+<h1>🔥 TURNAMEN FREE FIRE ANTAR KELAS 10 🔥</h1>
+<button class="btn" onclick="scrollTo(0,9999)">LIHAT PESERTA</button>
+</div>
+
+<div id="list" style="padding:40px"></div>
+
+<script>
+let data=JSON.parse(localStorage.getItem("tim"))||[];
+data.forEach(t=>{
+list.innerHTML+=`<h3>${t.team} - ${t.kelas}</h3>`;
+});
+</script>
+
+</body>
+</html>
